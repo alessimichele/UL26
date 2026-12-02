@@ -21,3 +21,5 @@ Lab exercises tracks:
 - [Lab 7](lab7.pdf) solution [here](Notebooks/Lab7-kMedoids-cMeans.ipynb)
 
 - [Lab 8](lab8.pdf) solution [here](Notebooks/Lab8-HierarchicalSpectral.ipynb)
+
+- [Lab 9](lab9.pdf)
