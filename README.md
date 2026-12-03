@@ -22,4 +22,4 @@ Lab exercises tracks:
 
 - [Lab 8](lab8.pdf) solution [here](Notebooks/Lab8-HierarchicalSpectral.ipynb)
 
-- [Lab 9](lab9.pdf)
+- [Lab 9](lab9.pdf) solution [here](Notebooks/Lab9-DensityPeaks.ipynb)
